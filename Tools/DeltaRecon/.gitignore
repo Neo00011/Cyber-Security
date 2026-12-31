@@ -1,0 +1,10 @@
+.env
+*.log
+scope.txt
+out_of_scope.txt
+domain_db.tsv
+takeover_reported.txt
+digest_*.tsv
+.last_*
+work/
+extra/
